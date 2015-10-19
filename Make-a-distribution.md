@@ -4,18 +4,17 @@ This page is about how to upload the latest version of the CAP project to GAP.
 ## Initial setup
 The initial setup creates the gh-pages folder and branch on your system
 
-1. Clone a new version of the CAP project, or go to your existing one.
+1. Make a clone of the gh-pages branch of CAP project in the gh-pages folder of you CAP project repository
 
     ```
-    git clone https://github.com/homalg-project/CAP_project.git
+    git clone https://github.com/homalg-project/CAP_project.git gh-pages
     ```
-2. Make a folder for the homepage
+2. Change into the homepage folder
 
     ```
-    cd CAP_project
-    mkdir gh-pages
+    cd gh-pages
     ```
-3. Go into the gh_pages folder, and clone the gh_pages branch into it.
+3. Checkout the github pages branch.
     
    ```
    git checkout -b gh-pages origin/gh-pages --no-track
