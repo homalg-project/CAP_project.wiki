@@ -17,7 +17,7 @@ The initial setup creates the gh-pages folder and branch on your system
 3. Checkout the github pages branch.
     
    ```
-   git checkout -b gh-pages origin/gh-pages --no-track
+   git checkout -b gh-pages origin/gh-pages
    ```
 4. Add the remote name homalg
 
